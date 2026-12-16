@@ -1,0 +1,38 @@
+schema_version: "1.0"
+
+id: rootcon-ctf-2026
+competition_id: rootcon-ctf
+
+year: 2026
+name: "ROOTCON 20 CHV CTF"
+
+status: unknown
+
+verification: needs_scope_review
+
+dates:
+  start: null
+  end: null
+
+statistics:
+  participant_count: null
+  challenge_count: 1
+
+references:
+  - title: "ROOTCONLabs/ROOTCON-CTF-Writeups (ROOTCON 20 CHV CTF 2026 section)"
+    url: "https://github.com/ROOTCONLabs/ROOTCON-CTF-Writeups"
+    type: "official_repository"
+    accessed: "2026-12-16"
+  - title: "ROOTCONLabs/carhacking (RC20 CHV CTF challenge directory)"
+    url: "https://github.com/ROOTCONLabs/carhacking/tree/master/ctf/chvctf20"
+    type: "official_repository"
+    accessed: "2026-12-16"
+
+challenge_materials_imported: true
+
+notes: >-
+  The official ROOTCONLabs writeup index labels this edition "ROOTCON 20 CHV
+  CTF (2026)". Only one challenge source directory was identified from official
+  ROOTCONLabs material, and its two original files were imported under archive
+  maintainer authorization. Exact event dates, delivery, and whether CHV CTF is
+  a separate series or a ROOTCON track remain unresolved.

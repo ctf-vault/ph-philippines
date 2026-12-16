@@ -1,0 +1,23 @@
+schema_version: '1.0'
+id: rootcon-ctf-2011
+competition_id: rootcon-ctf
+year: 2011
+name: ROOTCON 5
+status: completed
+verification: needs_scope_review
+dates:
+  start: '2011-09-09'
+  end: '2011-09-10'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: ROOTCON 5 official archive
+  url: https://www.rootcon.org/html/archives/rc5
+  type: official_website
+  accessed: '2026-12-16'
+challenge_materials_imported: false
+notes: The official ROOTCON archive page lists Capture The Flag among the conference contests. Dates 2011-09-09
+  to 2011-09-10 are conference dates from that archive page; CTF-specific dates were not separately stated.
+  No official challenge source package was found in ROOTCONLabs repositories or the ROOTCON media server,
+  so no challenge files were imported.

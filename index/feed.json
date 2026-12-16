@@ -1,6 +1,428 @@
 {
   "country": "PH",
-  "events": [],
+  "events": [
+    {
+      "id": "rootcon-ctf",
+      "name": "ROOTCON CTF",
+      "organizer": "ROOTCON / ROOTCON Labs",
+      "url": "https://www.rootcon.org/",
+      "years": {
+        "2011": {
+          "archived": false,
+          "date_end": "2011-09-10",
+          "date_start": "2011-09-09",
+          "name": "ROOTCON 5",
+          "refs": [
+            {
+              "title": "ROOTCON 5 official archive",
+              "type": "official_website",
+              "url": "https://www.rootcon.org/html/archives/rc5"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/rootcon-ctf/2011",
+          "status": "completed"
+        },
+        "2012": {
+          "archived": false,
+          "date_end": "2012-09-08",
+          "date_start": "2012-09-07",
+          "name": "ROOTCON 6",
+          "refs": [
+            {
+              "title": "ROOTCONLabs/ROOTCON-CTF-Writeups",
+              "type": "official_repository",
+              "url": "https://github.com/ROOTCONLabs/ROOTCON-CTF-Writeups"
+            },
+            {
+              "title": "ROOTCON 6 official archive",
+              "type": "official_website",
+              "url": "https://www.rootcon.org/html/archives/rc6"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Easter Egg Hunt",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/rootcon-ctf/2012",
+          "status": "completed"
+        },
+        "2013": {
+          "archived": false,
+          "date_end": "2013-09-14",
+          "date_start": "2013-09-13",
+          "name": "ROOTCON 7",
+          "refs": [
+            {
+              "title": "ROOTCON 7 official archive",
+              "type": "official_website",
+              "url": "https://www.rootcon.org/html/archives/rc7"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/rootcon-ctf/2013",
+          "status": "completed"
+        },
+        "2014": {
+          "archived": false,
+          "date_end": "2014-09-27",
+          "date_start": "2014-09-26",
+          "name": "ROOTCON 8",
+          "refs": [
+            {
+              "title": "ROOTCON 8 official archive",
+              "type": "official_website",
+              "url": "https://www.rootcon.org/html/archives/rc8"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/rootcon-ctf/2014",
+          "status": "completed"
+        },
+        "2015": {
+          "archived": false,
+          "date_end": "2015-09-19",
+          "date_start": "2015-09-18",
+          "name": "ROOTCON 9",
+          "refs": [
+            {
+              "title": "ROOTCON 9 official archive",
+              "type": "official_website",
+              "url": "https://www.rootcon.org/html/archives/rc9"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/rootcon-ctf/2015",
+          "status": "completed"
+        },
+        "2016": {
+          "archived": false,
+          "date_end": "2016-09-23",
+          "date_start": "2016-09-22",
+          "name": "ROOTCON 10",
+          "refs": [
+            {
+              "title": "ROOTCON 10 official archive",
+              "type": "official_website",
+              "url": "https://www.rootcon.org/html/archives/rc10"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/rootcon-ctf/2016",
+          "status": "completed"
+        },
+        "2017": {
+          "archived": false,
+          "date_end": "2017-09-22",
+          "date_start": "2017-09-21",
+          "name": "ROOTCON 11",
+          "refs": [
+            {
+              "title": "ROOTCONLabs/ROOTCON-CTF-Writeups",
+              "type": "official_repository",
+              "url": "https://github.com/ROOTCONLabs/ROOTCON-CTF-Writeups"
+            },
+            {
+              "title": "ROOTCON 11 official archive",
+              "type": "official_website",
+              "url": "https://www.rootcon.org/html/archives/rc11"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/rootcon-ctf/2017",
+          "status": "completed"
+        },
+        "2018": {
+          "archived": false,
+          "date_end": "2018-09-28",
+          "date_start": "2018-09-27",
+          "name": "ROOTCON 12",
+          "refs": [
+            {
+              "title": "ROOTCONLabs/ROOTCON-CTF-Writeups",
+              "type": "official_repository",
+              "url": "https://github.com/ROOTCONLabs/ROOTCON-CTF-Writeups"
+            },
+            {
+              "title": "ROOTCON 12 official archive",
+              "type": "official_website",
+              "url": "https://www.rootcon.org/html/archives/rc12"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/rootcon-ctf/2018",
+          "status": "completed"
+        },
+        "2019": {
+          "archived": false,
+          "date_end": "2019-09-27",
+          "date_start": "2019-09-25",
+          "name": "ROOTCON 13",
+          "refs": [
+            {
+              "title": "ROOTCONLabs/ROOTCON-CTF-Writeups",
+              "type": "official_repository",
+              "url": "https://github.com/ROOTCONLabs/ROOTCON-CTF-Writeups"
+            },
+            {
+              "title": "ROOTCON 13 official archive",
+              "type": "official_website",
+              "url": "https://www.rootcon.org/html/archives/rc13"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/rootcon-ctf/2019",
+          "status": "completed"
+        },
+        "2020": {
+          "archived": false,
+          "name": "ROOTCON 14 (Recovery Mode / Easter Egg Hunt)",
+          "refs": [
+            {
+              "title": "ROOTCONLabs/ROOTCON-CTF-Writeups",
+              "type": "official_repository",
+              "url": "https://github.com/ROOTCONLabs/ROOTCON-CTF-Writeups"
+            },
+            {
+              "title": "ROOTCON 14 official archive",
+              "type": "official_website",
+              "url": "https://www.rootcon.org/html/archives/rc14"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "easter-egg-hunt",
+              "name": "Easter Egg Hunt",
+              "type": "other"
+            },
+            {
+              "id": "recovery-mode",
+              "name": "Recovery Mode",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/rootcon-ctf/2020",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": false,
+          "name": "ROOTCON 15",
+          "refs": [
+            {
+              "title": "ROOTCONLabs/ROOTCON-CTF-Writeups",
+              "type": "official_repository",
+              "url": "https://github.com/ROOTCONLabs/ROOTCON-CTF-Writeups"
+            },
+            {
+              "title": "ROOTCON 15 official archive",
+              "type": "official_website",
+              "url": "https://www.rootcon.org/html/archives/rc15"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/rootcon-ctf/2021",
+          "status": "completed"
+        },
+        "2022": {
+          "archived": false,
+          "name": "ROOTCON 16",
+          "refs": [
+            {
+              "title": "ROOTCONLabs/ROOTCON-CTF-Writeups",
+              "type": "official_repository",
+              "url": "https://github.com/ROOTCONLabs/ROOTCON-CTF-Writeups"
+            },
+            {
+              "title": "ROOTCON 16 official archive",
+              "type": "official_website",
+              "url": "https://www.rootcon.org/html/archives/rc16"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "pre-qualifiers",
+              "name": "Pre-Qualifiers",
+              "type": "qualification"
+            },
+            {
+              "id": "finals",
+              "name": "Finals",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/rootcon-ctf/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": false,
+          "name": "ROOTCON 17",
+          "refs": [
+            {
+              "title": "ROOTCONLabs/ROOTCON-CTF-Writeups",
+              "type": "official_repository",
+              "url": "https://github.com/ROOTCONLabs/ROOTCON-CTF-Writeups"
+            },
+            {
+              "title": "ROOTCON 17 official archive",
+              "type": "official_website",
+              "url": "https://www.rootcon.org/html/archives/rc17"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "qualifiers",
+              "name": "Qualifiers",
+              "type": "qualification"
+            }
+          ],
+          "slug": "competitions/rootcon-ctf/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": false,
+          "name": "ROOTCON 18",
+          "refs": [
+            {
+              "title": "ROOTCONLabs/ROOTCON-CTF-Writeups",
+              "type": "official_repository",
+              "url": "https://github.com/ROOTCONLabs/ROOTCON-CTF-Writeups"
+            },
+            {
+              "title": "ROOTCON 18 official archive",
+              "type": "official_website",
+              "url": "https://www.rootcon.org/html/archives/rc18"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "pre-qualifiers",
+              "name": "Pre-Qualifiers",
+              "type": "qualification"
+            },
+            {
+              "id": "finals",
+              "name": "Finals",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/rootcon-ctf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": false,
+          "name": "ROOTCON 19",
+          "refs": [
+            {
+              "title": "ROOTCON 19 official archive",
+              "type": "official_website",
+              "url": "https://www.rootcon.org/html/archives/rc19"
+            },
+            {
+              "title": "ROOTCON 19 contest announcement",
+              "type": "organizer_announcement",
+              "url": "https://www.rootcon.org/news/rc19-contests-registration-update/"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/rootcon-ctf/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "ramn": 1
+          },
+          "challenge_count": 1,
+          "name": "ROOTCON 20 CHV CTF",
+          "refs": [
+            {
+              "title": "ROOTCONLabs/ROOTCON-CTF-Writeups (ROOTCON 20 CHV CTF 2026 section)",
+              "type": "official_repository",
+              "url": "https://github.com/ROOTCONLabs/ROOTCON-CTF-Writeups"
+            },
+            {
+              "title": "ROOTCONLabs/carhacking (RC20 CHV CTF challenge directory)",
+              "type": "official_repository",
+              "url": "https://github.com/ROOTCONLabs/carhacking/tree/master/ctf/chvctf20"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 1,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/rootcon-ctf/2026",
+          "status": "unknown"
+        }
+      }
+    }
+  ],
   "id": "ph",
   "name": "Philippines"
 }

@@ -1,2 +1,76 @@
-schema_version: "1.0"
-candidates: []
+schema_version: '1.0'
+candidates:
+- name: HackForGov / Hack4Gov Capture the Flag (DICT–NCERT Philippines)
+  possible_id: hack4gov
+  status: needs_scope_review
+  reason: Philippine government cybersecurity competition program publicly associated with DICT/NCERT
+    branding (name appears in PH cybersecurity context), but official event pages, yearly editions, round
+    structure, organizers of record, and official challenge-source repositories were not verifiably accessible
+    from this environment (ncert.gov.ph/dict.gov.ph returned 403/blocked; no official GitHub org/repo
+    confirmed). Needs primary-source confirmation before creating competition/edition records.
+  next_steps:
+  - Confirm official organizer identity and canonical event name from DICT/NCERT primary pages or announcements.
+  - Identify editions/years, divisions (student/professional/regional), and round structure (qualification/finals).
+  - Locate official challenge release repositories or authorized archives; confirm licensing/redistribution
+    per challenge.
+  - Check CTFtime/official social posts only as secondary corroboration; do not import without primary
+    evidence.
+  references:
+  - title: NCERT Philippines (access blocked during research)
+    url: https://ncert.gov.ph/
+    type: official_website
+    accessed: '2026-12-15'
+  - title: DICT Philippines (access blocked during research)
+    url: https://dict.gov.ph/
+    type: official_website
+    accessed: '2026-12-15'
+- name: CyLab 'Hack4Gov PH Regional & ASEAN Cyber SEA Game' challenge bank (unofficial/authority unclear)
+  possible_id: cylab-hack4gov-ph-bank
+  status: needs_scope_review
+  reason: Public GitHub repository 'BrianC0des/cylab-challenges' describes itself as an "Official Hack4Gov
+    PH Regional & ASEAN Cyber SEA Game Challenge Bank" and contains 100 challenge definitions/files, but
+    ownership/authorization is unclear (personal GitHub account, no license file declared, no DICT/NCERT
+    ownership proof). It may be a training bank rather than an official competition release. Do not import
+    as official Hack4Gov competition materials without authorization and provenance confirmation.
+  next_steps:
+  - Confirm with DICT/NCERT or repository owner whether this is an official release or an unofficial training
+    bank.
+  - Determine which challenges map to actual Hack4Gov/ASEAN Cyber SEA Game editions versus original practice
+    content.
+  - Obtain explicit redistribution/license terms before copying any challenge files.
+  - If unofficial, keep as secondary reference only; do not represent as official competition archive.
+  references:
+  - title: BrianC0des/cylab-challenges (GitHub)
+    url: https://github.com/BrianC0des/cylab-challenges
+    type: other
+    accessed: '2026-12-15'
+  - title: cylab-challenges challenges.json (raw)
+    url: https://raw.githubusercontent.com/BrianC0des/cylab-challenges/main/challenges.json
+    type: other
+    accessed: '2026-12-15'
+- name: BANDILA CTF League (Philippines-focused weekly CTF)
+  possible_id: bandila-ctf
+  status: needs_scope_review
+  reason: Public GitHub repository zhameersheraz/BANDILA-ctf describes BANDILA as 'A weekly CTF league
+    for the Philippines' (weekly batches, live board, challenge instances). This is PH-focused but organizer
+    identity/organizational status is unclear (personal GitHub account). It is a recurring league format,
+    not a traditional annual competition with fixed editions/rounds; archive fit needs scope decision.
+    No license is declared (GitHub license=null) and challenge instances are generated; redistribution/archival
+    permission is unknown.
+  next_steps:
+  - Confirm organizer identity (individual/team/org) and whether it qualifies as a PH-organized competition/series
+    for this archive.
+  - Determine canonical event model (weekly league vs competition editions) and whether to represent as
+    one competition with periodic rounds/editions.
+  - Confirm license/redistribution permission before copying challenge content; record provenance/commit
+    if imported.
+  - Capture official site/announcements beyond GitHub repo as primary context.
+  references:
+  - title: zhameersheraz/BANDILA-ctf (GitHub)
+    url: https://github.com/zhameersheraz/BANDILA-ctf
+    type: other
+    accessed: '2026-12-16'
+  - title: BANDILA live site
+    url: https://bandila.pages.dev
+    type: other
+    accessed: '2026-12-16'

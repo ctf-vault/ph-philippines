@@ -1,4 +1,281 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "ROOTCON 5",
+          "path": "competitions/rootcon-ctf/2011",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/rootcon-ctf/2011/rounds/main"
+            }
+          ],
+          "year": 2011
+        },
+        {
+          "divisions": [],
+          "name": "ROOTCON 6",
+          "path": "competitions/rootcon-ctf/2012",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Easter Egg Hunt",
+              "path": "competitions/rootcon-ctf/2012/rounds/main"
+            }
+          ],
+          "year": 2012
+        },
+        {
+          "divisions": [],
+          "name": "ROOTCON 7",
+          "path": "competitions/rootcon-ctf/2013",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/rootcon-ctf/2013/rounds/main"
+            }
+          ],
+          "year": 2013
+        },
+        {
+          "divisions": [],
+          "name": "ROOTCON 8",
+          "path": "competitions/rootcon-ctf/2014",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/rootcon-ctf/2014/rounds/main"
+            }
+          ],
+          "year": 2014
+        },
+        {
+          "divisions": [],
+          "name": "ROOTCON 9",
+          "path": "competitions/rootcon-ctf/2015",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/rootcon-ctf/2015/rounds/main"
+            }
+          ],
+          "year": 2015
+        },
+        {
+          "divisions": [],
+          "name": "ROOTCON 10",
+          "path": "competitions/rootcon-ctf/2016",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/rootcon-ctf/2016/rounds/main"
+            }
+          ],
+          "year": 2016
+        },
+        {
+          "divisions": [],
+          "name": "ROOTCON 11",
+          "path": "competitions/rootcon-ctf/2017",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/rootcon-ctf/2017/rounds/main"
+            }
+          ],
+          "year": 2017
+        },
+        {
+          "divisions": [],
+          "name": "ROOTCON 12",
+          "path": "competitions/rootcon-ctf/2018",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/rootcon-ctf/2018/rounds/main"
+            }
+          ],
+          "year": 2018
+        },
+        {
+          "divisions": [],
+          "name": "ROOTCON 13",
+          "path": "competitions/rootcon-ctf/2019",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/rootcon-ctf/2019/rounds/main"
+            }
+          ],
+          "year": 2019
+        },
+        {
+          "divisions": [],
+          "name": "ROOTCON 14 (Recovery Mode / Easter Egg Hunt)",
+          "path": "competitions/rootcon-ctf/2020",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "easter-egg-hunt",
+              "name": "Easter Egg Hunt",
+              "path": "competitions/rootcon-ctf/2020/rounds/easter-egg-hunt"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "recovery-mode",
+              "name": "Recovery Mode",
+              "path": "competitions/rootcon-ctf/2020/rounds/recovery-mode"
+            }
+          ],
+          "year": 2020
+        },
+        {
+          "divisions": [],
+          "name": "ROOTCON 15",
+          "path": "competitions/rootcon-ctf/2021",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/rootcon-ctf/2021/rounds/main"
+            }
+          ],
+          "year": 2021
+        },
+        {
+          "divisions": [],
+          "name": "ROOTCON 16",
+          "path": "competitions/rootcon-ctf/2022",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "finals",
+              "name": "Finals",
+              "path": "competitions/rootcon-ctf/2022/rounds/finals"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "pre-qualifiers",
+              "name": "Pre-Qualifiers",
+              "path": "competitions/rootcon-ctf/2022/rounds/pre-qualifiers"
+            }
+          ],
+          "year": 2022
+        },
+        {
+          "divisions": [],
+          "name": "ROOTCON 17",
+          "path": "competitions/rootcon-ctf/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualifiers",
+              "name": "Qualifiers",
+              "path": "competitions/rootcon-ctf/2023/rounds/qualifiers"
+            }
+          ],
+          "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "ROOTCON 18",
+          "path": "competitions/rootcon-ctf/2024",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "finals",
+              "name": "Finals",
+              "path": "competitions/rootcon-ctf/2024/rounds/finals"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "pre-qualifiers",
+              "name": "Pre-Qualifiers",
+              "path": "competitions/rootcon-ctf/2024/rounds/pre-qualifiers"
+            }
+          ],
+          "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "ROOTCON 19",
+          "path": "competitions/rootcon-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/rootcon-ctf/2025/rounds/main"
+            }
+          ],
+          "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "ROOTCON 20 CHV CTF",
+          "path": "competitions/rootcon-ctf/2026",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "ramn",
+                  "id": "rootcon-ctf-2026-main-ramn-001",
+                  "name": "Phantom Throttle",
+                  "path": "competitions/rootcon-ctf/2026/rounds/main/ramn/001-phantom-throttle",
+                  "slug": "001-phantom-throttle"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/rootcon-ctf/2026/rounds/main"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "rootcon-ctf",
+      "name": "ROOTCON CTF",
+      "path": "competitions/rootcon-ctf"
+    }
+  ],
   "schema_version": "1.0"
 }

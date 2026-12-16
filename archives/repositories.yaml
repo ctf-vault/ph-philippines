@@ -1,5 +1,136 @@
-# Registry of upstream repositories and archives.
-# Copy items from templates/archive.yaml into repositories.
-# A registry entry is not permission to redistribute its contents.
 schema_version: "1.0"
-repositories: []
+repositories:
+  - schema_version: "1.0"
+    id: rootconlabs-carhacking
+    name: "ROOTCONLabs/carhacking"
+    source:
+      type: github
+      url: "https://github.com/ROOTCONLabs/carhacking"
+      owner: "ROOTCONLabs"
+      repository: "carhacking"
+      branch: "master"
+      commit: "7013eec00b4b36f73ca9245aa56db42a7e060a7e"
+      path: "ctf/chvctf20"
+    competition_id: rootcon-ctf
+    edition_year: 2026
+    round_id: main
+    maintainer:
+      type: organization
+      name: "ROOTCONLabs"
+      url: "https://github.com/ROOTCONLabs"
+    access:
+      visibility: public
+      access_date: "2026-12-16"
+    content_types:
+      - challenge_materials
+      - writeups
+      - infrastructure
+    challenge_count: 1
+    categories:
+      - ramn
+    verification:
+      status: partially_verified
+      last_checked: "2026-12-16"
+    licensing:
+      declared_license: null
+      redistribution: permitted
+    references:
+      - title: "ROOTCONLabs/carhacking"
+        url: "https://github.com/ROOTCONLabs/carhacking"
+        type: official_repository
+        accessed: "2026-12-16"
+    notes: >-
+      Official ROOTCONLabs repository. The ctf/chvctf20/ramn directory contains
+      Phantom Throttle challenge material (phantom_throttle.md and ECUA.hex).
+      The upstream repository declares no license. The archive maintainer
+      explicitly authorized import on 2026-12-16 and elected to treat the copied
+      material as MIT; see the challenge record for the archive-side licensing
+      decision.
+
+  - schema_version: "1.0"
+    id: rootconlabs-ctf-writeups
+    name: "ROOTCONLabs/ROOTCON-CTF-Writeups"
+    source:
+      type: github
+      url: "https://github.com/ROOTCONLabs/ROOTCON-CTF-Writeups"
+      owner: "ROOTCONLabs"
+      repository: "ROOTCON-CTF-Writeups"
+      branch: "master"
+      commit: "1e42fb55eabde4fbe816cadc0fa907955038f3b3"
+      path: null
+    competition_id: rootcon-ctf
+    edition_year: null
+    round_id: null
+    maintainer:
+      type: organization
+      name: "ROOTCONLabs"
+      url: "https://github.com/ROOTCONLabs"
+    access:
+      visibility: public
+      access_date: "2026-12-16"
+    content_types:
+      - writeups
+    challenge_count: null
+    categories: []
+    verification:
+      status: verified
+      last_checked: "2026-12-16"
+    licensing:
+      declared_license: null
+      redistribution: unknown
+    references:
+      - title: "ROOTCONLabs/ROOTCON-CTF-Writeups"
+        url: "https://github.com/ROOTCONLabs/ROOTCON-CTF-Writeups"
+        type: official_repository
+        accessed: "2026-12-16"
+    notes: >-
+      Official ROOTCONLabs compilation of links to ROOTCON CTF writeups through
+      the years. Used as primary evidence of recurring editions; not a challenge
+      source archive and not copied into the archive.
+
+  - schema_version: "1.0"
+    id: rootcon-org-archives
+    name: "ROOTCON official archives"
+    source:
+      type: website
+      url: "https://www.rootcon.org/html/archives/"
+      owner: "ROOTCON Conference Inc."
+      repository: null
+      branch: null
+      commit: null
+      path: null
+    competition_id: rootcon-ctf
+    edition_year: null
+    round_id: null
+    maintainer:
+      type: organization
+      name: "ROOTCON Conference Inc."
+      url: "https://www.rootcon.org/"
+    access:
+      visibility: public
+      access_date: "2026-12-16"
+    content_types:
+      - other
+    challenge_count: null
+    categories: []
+    verification:
+      status: verified
+      last_checked: "2026-12-16"
+    licensing:
+      declared_license: null
+      redistribution: unknown
+    references:
+      - title: "ROOTCON archives index"
+        url: "https://www.rootcon.org/html/archives/"
+        type: official_website
+        accessed: "2026-12-16"
+      - title: "ROOTCON 19 contests registration update"
+        url: "https://www.rootcon.org/news/rc19-contests-registration-update/"
+        type: organizer_announcement
+        accessed: "2026-12-16"
+    notes: >-
+      Official ROOTCON archive pages for ROOTCON 1-20. Used as primary evidence
+      of edition years, conference dates, and the presence of Capture The Flag
+      contests from ROOTCON 5 (2011) onward. No challenge source packages are
+      linked from these pages.
+

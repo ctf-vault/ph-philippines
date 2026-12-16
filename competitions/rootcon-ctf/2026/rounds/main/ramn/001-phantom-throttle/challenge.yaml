@@ -1,0 +1,91 @@
+schema_version: "1.0"
+
+id: rootcon-ctf-2026-main-ramn-001
+name: Phantom Throttle
+slug: 001-phantom-throttle
+original_name: null
+
+competition_id: rootcon-ctf
+edition_year: 2026
+division_id: null
+round_id: main
+
+category: ramn
+original_category: "RAMN"
+
+description: >-
+  CHV CTF 2026 RAMN challenge involving CAN bus reconnaissance, spoofing a
+  computed RPM frame, and decoding the resulting reward frames.
+
+difficulty:
+  value: null
+  source: unknown
+tags: []
+
+authors:
+  - name: "Jerold"
+    team: "CHVPH"
+
+organization: "ROOTCON Labs / Car Hacking Village Philippines"
+
+provenance:
+  archive_id: rootconlabs-carhacking
+  source_type: git
+  repository: "https://github.com/ROOTCONLabs/carhacking"
+  commit: "7013eec00b4b36f73ca9245aa56db42a7e060a7e"
+  original_path: "ctf/chvctf20/ramn"
+
+preservation:
+  path: "original/"
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+    - path: "phantom_throttle.md"
+      algorithm: "sha256"
+      value: "8d650fee7582c490e0a865520646cf275cc0dc66836706c68a77ff7228da9b56"
+    - path: "ECUA.hex"
+      algorithm: "sha256"
+      value: "790e080dd62a750a5e144544948891ca4ccbb4028a790c571bf4140f70ceb3a2"
+
+licensing:
+  declared_license: "MIT"
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: null
+  attribution: null
+  permission_reference: "Archive maintainer authorization recorded 2026-12-16 to treat imported material as MIT."
+
+environment:
+  type: null
+  services: []
+  requirements: []
+
+references:
+  - title: "ROOTCONLabs/ROOTCON-CTF-Writeups (Phantom Throttle entry)"
+    url: "https://github.com/ROOTCONLabs/ROOTCON-CTF-Writeups"
+    type: "official_repository"
+    accessed: "2026-12-16"
+  - title: "ROOTCONLabs/carhacking (ctf/chvctf20/ramn)"
+    url: "https://github.com/ROOTCONLabs/carhacking/tree/master/ctf/chvctf20/ramn"
+    type: "official_repository"
+    accessed: "2026-12-16"
+  - title: "Phantom Throttle challenge writeup (official repository)"
+    url: "https://raw.githubusercontent.com/ROOTCONLabs/carhacking/master/ctf/chvctf20/ramn/phantom_throttle.md"
+    type: "official_repository"
+    accessed: "2026-12-16"
+
+verification: needs_scope_review
+
+notes: >-
+  Original files were copied from the official ROOTCONLabs/carhacking repository
+  at the recorded commit. The upstream repository declares no license; the
+  archive maintainer explicitly authorized import on 2026-12-16 and elected to
+  treat this imported material as MIT. This is an archive-side licensing
+  decision, not an upstream license declaration. The source category label
+  "RAMN" is preserved in original_category and normalized to the `ramn` category
+  directory. Checksums were verified against both the upstream blobs and the
+  copied local files. The exact challenge-file roles and full challenge set for
+  the edition are not yet established.
